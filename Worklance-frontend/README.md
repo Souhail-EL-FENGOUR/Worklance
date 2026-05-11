@@ -1,16 +1,69 @@
-# React + Vite
+# Worklance 🚀
+### Modern Freelance Management Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Worklance is a premium, institutional-grade SaaS platform designed specifically for freelancers to manage their entire business workflow. From client onboarding to project delivery and payment tracking, Worklance provides a seamless, high-end experience.
 
-Currently, two official plugins are available:
+![Dashboard Preview](https://via.placeholder.com/1200x600?text=Worklance+Dashboard+Preview)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Features
 
-## React Compiler
+- **Premium Dashboard**: A clean, modern interface with real-time stats and smooth animations.
+- **Hierarchical Project Management**: Transition from a global projects list to deep, dedicated project workspaces.
+- **Interactive Project Tabs**: 
+  - **Overview**: High-level project health and stats.
+  - **Milestones**: Detailed phase tracking with payment statuses (Paid/Pending).
+  - **Invoices & Payments**: Professional financial tracking for every deliverable.
+  - **Proofs & Files**: Centralized asset management for delivery evidence.
+- **Client Management**: Dedicated CRM-style views for client tracking and project history.
+- **Progress Tracking**: Animated visual feedback on project and milestone completion.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend**: React 19, Tailwind CSS v4, Lucide React (Icons), React Router 7.
+- **Styling**: Premium custom CSS with a focus on "Glassmorphism" and high-end aesthetics.
+- **Backend**: Laravel (API-ready).
+- **Icons**: Lucide React.
+- **Typography**: Outfit (Google Fonts).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/YourUsername/Worklance.git
+   ```
+
+2. **Navigate to the frontend directory**:
+   ```bash
+   cd Worklance/Worklance-frontend
+   ```
+
+3. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+4. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+## 📸 Screenshots
+
+| Projects List | Project Workspace |
+| :--- | :--- |
+| ![Projects](https://via.placeholder.com/400x250?text=Projects+List) | ![Details](https://via.placeholder.com/400x250?text=Project+Details) |
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+Built with ❤️ by [Souhail EL FENGOUR](https://github.com/Souhail-EL-FENGOUR)
