@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  @apply antialiased text-gray-900 bg-[#f5f7fb];
+}
+
+button, 
+[role="button"],
+input[type="button"],
+input[type="submit"],
+select {
+  cursor: pointer;
+}
+
+a {
+  cursor: pointer;
+}
